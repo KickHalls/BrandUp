@@ -24,6 +24,11 @@ We specialize in:
 ---
 
 ## 🛠️ Our Skill Tree & Tech Stack
+
+
+
+## 🕹️ Key Features & Services
+
 -  Media Buying & Performance Advertising
 -  Social Media Management
 -  Content Creation & Creative Production
@@ -31,9 +36,6 @@ We specialize in:
 -  Website Development & Landing Pages
 -  E-commerce Development & Marketing
 -  Marketing Strategy & Consulting
-
-
-## 🕹️ Key Features & Services
 
 ## 📂 Project Documentation & Progress
 
