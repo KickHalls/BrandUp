@@ -28,6 +28,15 @@ We specialize in:
 
 ## 🕹️ Key Features & Services
 
+## 📂 Project Documentation & Progress
+
+Explore BrandUp's development journey, including market research,
+strategic planning, brand development, creative work, and project milestones.
+
+**Access the complete project archive:**
+
+[📁 BrandUp — Google Drive Documentation](https://drive.google.com/drive/folders/1VCjiyPQKQ3jhB0-BWwtsJcZGtp1vFPD0?usp=drive_link)
+
 ### 1. 🎨 Visual Branding & Identity
 * Custom logo generation (including our signature retro arcade monograms)
 * Brand style guides (colors, typography, tone of voice)
