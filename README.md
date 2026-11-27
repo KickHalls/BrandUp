@@ -23,10 +23,6 @@ We specialize in:
 
 ---
 
-## 🛠️ Our Skill Tree & Tech Stack
-
-
-
 ## 🕹️ Key Features & Services
 
 -  Media Buying & Performance Advertising
@@ -36,7 +32,7 @@ We specialize in:
 -  Website Development & Landing Pages
 -  E-commerce Development & Marketing
 -  Marketing Strategy & Consulting
-
+---
 ## 📂 Project Documentation & Progress
 
 Explore BrandUp's development journey, including market research,
